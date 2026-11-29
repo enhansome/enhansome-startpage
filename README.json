@@ -283,11 +283,11 @@
                 "id": 528313152,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T12:15:42Z",
+                "last_commit": "2026-11-29T12:16:54Z",
                 "open_issues": 1,
                 "owner": "gethomepage",
                 "repo": "homepage",
-                "stars": 33857,
+                "stars": 33872,
                 "topics": [
                   "docker",
                   "homepage",
@@ -316,7 +316,7 @@
                 "open_issues": 15,
                 "owner": "lissy93",
                 "repo": "dashy",
-                "stars": 27093,
+                "stars": 27105,
                 "topics": [
                   "awesome",
                   "dashboard",
@@ -351,7 +351,7 @@
                 "open_issues": 8,
                 "owner": "linuxserver",
                 "repo": "Heimdall",
-                "stars": 9427,
+                "stars": 9428,
                 "topics": [
                   "application-dashboard",
                   "bookmark",
@@ -393,7 +393,7 @@
                 "open_issues": 183,
                 "owner": "pawelmalak",
                 "repo": "flame",
-                "stars": 6689,
+                "stars": 6690,
                 "topics": [
                   "homepage",
                   "self-hosted",
@@ -418,7 +418,7 @@
                 "open_issues": 33,
                 "owner": "causefx",
                 "repo": "Organizr",
-                "stars": 5829,
+                "stars": 5830,
                 "topics": [
                   "bookmark",
                   "chat",
@@ -485,7 +485,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-06-07T05:14:36Z",
-                "open_issues": 50,
+                "open_issues": 49,
                 "owner": "hywax",
                 "repo": "mafl",
                 "stars": 763,
@@ -649,7 +649,7 @@
                 "open_issues": 6,
                 "owner": "PrettyCoffee",
                 "repo": "fluidity",
-                "stars": 366,
+                "stars": 365,
                 "topics": [
                   "emotionjs",
                   "github-page",
@@ -948,7 +948,7 @@
                 "id": 1305276627,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:06:09Z",
+                "last_commit": "2026-11-29T21:57:22Z",
                 "open_issues": 0,
                 "owner": "finish06",
                 "repo": "homepad",
@@ -1125,7 +1125,7 @@
                 "open_issues": 6,
                 "owner": "Nainish-Rai",
                 "repo": "aesthetic-startpage",
-                "stars": 205,
+                "stars": 204,
                 "topics": [
                   "css",
                   "startpage"
@@ -1635,7 +1635,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:07:39.275Z",
+    "last_updated": "2026-11-29T22:08:50.793Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a carefully compiled list of remarkable projects with the focus on startpages.",
@@ -1647,7 +1647,7 @@
       "open_issues": 14,
       "owner": "jnmcfly",
       "repo": "awesome-startpage",
-      "stars": 1337,
+      "stars": 1338,
       "topics": [
         "awesome",
         "awesome-list",
