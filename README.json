@@ -295,11 +295,11 @@
                 "id": 528313152,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T00:46:26Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T12:23:53Z",
+                "open_issues": 2,
                 "owner": "gethomepage",
                 "repo": "homepage",
-                "stars": 33891,
+                "stars": 33914,
                 "topics": [
                   "docker",
                   "homepage",
@@ -324,11 +324,11 @@
                 "id": 343078060,
                 "language": "Vue",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:14:59Z",
-                "open_issues": 14,
+                "last_commit": "2026-12-01T09:45:15Z",
+                "open_issues": 15,
                 "owner": "lissy93",
                 "repo": "dashy",
-                "stars": 27114,
+                "stars": 27128,
                 "topics": [
                   "awesome",
                   "dashboard",
@@ -359,8 +359,8 @@
                 "id": 119047018,
                 "language": "PHP",
                 "license": "MIT",
-                "last_commit": "2026-10-29T17:20:47Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-01T19:05:41Z",
+                "open_issues": 4,
                 "owner": "linuxserver",
                 "repo": "Heimdall",
                 "stars": 9429,
@@ -471,7 +471,7 @@
                 "open_issues": 22,
                 "owner": "migueravila",
                 "repo": "bento",
-                "stars": 2201,
+                "stars": 2202,
                 "topics": [
                   "bento",
                   "feather-icons",
@@ -530,7 +530,7 @@
                 "open_issues": 5,
                 "owner": "excalith",
                 "repo": "excalith-start-page",
-                "stars": 746,
+                "stars": 747,
                 "topics": [
                   "browser",
                   "browser-start-page",
@@ -688,7 +688,7 @@
                 "open_issues": 2,
                 "owner": "AllJavi",
                 "repo": "tartarus-startpage",
-                "stars": 331,
+                "stars": 333,
                 "topics": [
                   "anime",
                   "chrome",
@@ -720,7 +720,7 @@
                 "open_issues": 2,
                 "owner": "imreyesjorge",
                 "repo": "root-startpage",
-                "stars": 284,
+                "stars": 285,
                 "topics": [
                   "cards",
                   "fast",
@@ -960,7 +960,7 @@
                 "id": 1305276627,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T05:44:45Z",
+                "last_commit": "2026-12-02T02:22:43Z",
                 "open_issues": 0,
                 "owner": "finish06",
                 "repo": "homepad",
@@ -1085,7 +1085,7 @@
                 "open_issues": 6,
                 "owner": "refact0r",
                 "repo": "re-start",
-                "stars": 470,
+                "stars": 469,
                 "topics": [
                   "homepage",
                   "new-tab",
@@ -1647,7 +1647,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:45:22.958Z",
+    "last_updated": "2026-12-02T13:04:49.942Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a carefully compiled list of remarkable projects with the focus on startpages.",
@@ -1659,7 +1659,7 @@
       "open_issues": 14,
       "owner": "jnmcfly",
       "repo": "awesome-startpage",
-      "stars": 1338,
+      "stars": 1339,
       "topics": [
         "awesome",
         "awesome-list",
